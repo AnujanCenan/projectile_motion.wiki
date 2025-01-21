@@ -15,9 +15,9 @@ Rename js files to **tsx** files.
 Additional configuration in the tsconfig.json file. 
 <img width="900" alt="Screenshot 2025-01-21 at 1 12 48 pm" src="https://github.com/user-attachments/assets/fc828913-6ace-490c-a434-24556353b579" />
 
-resolveJsonModule allows Json files to be analysed for their types
-allowImportingTsExtensions allows ts (and tsx) files to be imported for their functions, classes, etc
-noEmit is a dependency for allowImportingTsExtensions to work.
+- resolveJsonModule allows Json files to be analysed for their types
+- allowImportingTsExtensions allows ts (and tsx) files to be imported for their functions, classes, etc
+- noEmit is a dependency for allowImportingTsExtensions to work.
 
 ## Step 5
 Ensure the typescript version in the package.json file is suitable for the react-scripts version. I had a problem where **npm i** wouldnt play nice because the latest version of typescript was not compatible with the latest reacts-script version.
